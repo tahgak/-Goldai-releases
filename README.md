@@ -1,0 +1,2 @@
+# -Goldai-releases
+bot
